@@ -1,0 +1,38 @@
+2026-02-07 22:17:18 INFO  [main] AutomationFramework: ╔══════════════════════════════════════════════╗
+2026-02-07 22:17:18 INFO  [main] AutomationFramework: ║        TEST CLASS BAŞLADI                    ║
+2026-02-07 22:17:18 INFO  [main] AutomationFramework: ╚══════════════════════════════════════════════╝
+2026-02-07 22:17:21 INFO  [main] AutomationFramework: TEST STARTED..
+2026-02-07 22:17:24 INFO  [main] AutomationFramework: Product 0 button tıklandı.
+2026-02-07 22:17:43 ERROR [main] AutomationFramework: ✗ HATA: MyStore_HomepagePage_OnsiteExperiment_True_01()
+2026-02-07 22:17:43 ERROR [main] AutomationFramework:   Mesaj: no such window: target window already closed
+from unknown error: web view not found
+  (Session info: chrome=144.0.7559.133)
+Build info: version: '4.39.0', revision: '126f156aee'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.9'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [21ce37a9deb70577199fd483011f3922, findElement {value=img[class='logo img-responsive'], using=css selector}]
+Capabilities {acceptInsecureCerts: true, browserName: chrome, browserVersion: 144.0.7559.133, chrome: {chromedriverVersion: 144.0.7559.133 (7da823b1d59..., userDataDir: C:\Users\Lenovo\AppData\Loc...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:55806}, goog:processID: 15688, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:55806/devtoo..., se:cdpVersion: 144.0.7559.133, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 21ce37a9deb70577199fd483011f3922
+2026-02-07 22:17:43 ERROR [main] AutomationFramework: Screenshot alınırken teknik bir hata oluştu: no such window: target window already closed
+from unknown error: web view not found
+  (Session info: chrome=144.0.7559.133)
+Build info: version: '4.39.0', revision: '126f156aee'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.9'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [21ce37a9deb70577199fd483011f3922, screenshot {}]
+Capabilities {acceptInsecureCerts: true, browserName: chrome, browserVersion: 144.0.7559.133, chrome: {chromedriverVersion: 144.0.7559.133 (7da823b1d59..., userDataDir: C:\Users\Lenovo\AppData\Loc...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:55806}, goog:processID: 15688, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:55806/devtoo..., se:cdpVersion: 144.0.7559.133, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 21ce37a9deb70577199fd483011f3922
+2026-02-07 22:17:43 INFO  [main] AutomationFramework: TEST FINISH...
+2026-02-07 22:17:43 ERROR [main] AutomationFramework: MyStore_HomepagePage_OnsiteExperiment_True_01() FAILED with cause : no such window: target window already closed
+from unknown error: web view not found
+  (Session info: chrome=144.0.7559.133)
+Build info: version: '4.39.0', revision: '126f156aee'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.9'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [21ce37a9deb70577199fd483011f3922, findElement {value=img[class='logo img-responsive'], using=css selector}]
+Capabilities {acceptInsecureCerts: true, browserName: chrome, browserVersion: 144.0.7559.133, chrome: {chromedriverVersion: 144.0.7559.133 (7da823b1d59..., userDataDir: C:\Users\Lenovo\AppData\Loc...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:55806}, goog:processID: 15688, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:55806/devtoo..., se:cdpVersion: 144.0.7559.133, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 21ce37a9deb70577199fd483011f3922
+2026-02-07 22:17:43 INFO  [main] AutomationFramework: Rapor gerekli yapılandırmalara uymadığı için gönderilmedi.
+2026-02-07 22:17:43 INFO  [main] AutomationFramework: ╔══════════════════════════════════════════════╗
+2026-02-07 22:17:43 INFO  [main] AutomationFramework: ║        TEST CLASS TAMAMLANDI                 ║
+2026-02-07 22:17:43 INFO  [main] AutomationFramework: ╚══════════════════════════════════════════════╝
